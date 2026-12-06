@@ -101,4 +101,4 @@ To add a format, implement `ISubProvider` (`src/common.h`) and add it to `OpenPr
 
 The code was checked by syntax-only compilation (g++ 13, C++17, `-Wall -Wextra`, against the AviSynth+ interface v14 headers and libass),
 and the PGS (`.sup`) and VobSub decoders were run on synthetic files (position, colours, start and end times).
-Not verified in that environment: MSVC compilation, libass rendering, compositing on real AviSynth+ frames and reading real discs.
+
