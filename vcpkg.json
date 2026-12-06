@@ -1,0 +1,5 @@
+{
+  "name": "avssub",
+  "version": "0.1.0",
+  "dependencies": [ "libass", "pkgconf" ]
+}
